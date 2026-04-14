@@ -1,3 +1,6 @@
+Descarga el juego listo para jugar aqui 
+(Solo en Windows. No requiere instalación de Python)
+
 Tetris POO - Juego en Python
 Este es un proyecto del clásico Tetris, construido desde cero utilizando Python y la librería Pygame. El proyecto fue diseñado bajo el paradigma de Programación Orientada a Objetos (POO), asegurando un código modular, escalable y fácil de mantener.
 
